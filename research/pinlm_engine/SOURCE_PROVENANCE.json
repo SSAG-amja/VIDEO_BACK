@@ -1,0 +1,222 @@
+[
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v9/types.py",
+    "source_sha256": "a84b6bd8a8b3e0a1f705adb2a6d50b7750698f13041aac425501ce0c1de0df0c",
+    "target": "pinlm_engine/types.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v9/lightfm_core.py",
+    "source_sha256": "d68697b8f3e388736c4efe3eb23656c7b387bff7b2c8d6316d41ae0acf0b7bcd",
+    "target": "pinlm_engine/lightfm_core.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v9/advanced_hybrid.py",
+    "source_sha256": "dfd6ad3add7ea10c3effc3bf4bb63886ed36675ee512a485e611ce647411edc0",
+    "target": "pinlm_engine/advanced_hybrid.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v9/safe_reranker.py",
+    "source_sha256": "63f7dbc8ca3391b9fa9432e208aac4a6ab4e80dd71e4467d5195847c1aeb2a33",
+    "target": "pinlm_engine/safe_reranker.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK/evaluation_v2/metrics.py",
+    "source_sha256": "b3be8846a2c7b325851af54a4cca157cdea80f3ff6a62aeac43d22de32003590",
+    "target": "evaluation_v2/metrics.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK/evaluation_v2/schemas.py",
+    "source_sha256": "5918b1825fbca00c80c285ffe555329f85f9cf443673791bd380d5c705009e30",
+    "target": "evaluation_v2/schemas.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK/evaluation_v2/protocol.py",
+    "source_sha256": "83dae55b191ce9eb43957901a3eba07606a0eacd6e24a4378ac3d0b3acde0380",
+    "target": "evaluation_v2/protocol.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK/evaluation_v2/io.py",
+    "source_sha256": "0f5c3079ba440fe0f08ad0a9cac20cdfc73142d081889ceb7989b41b3cd05d51",
+    "target": "evaluation_v2/io.py",
+    "change": "verbatim",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/domain/behavior.py",
+    "source_sha256": "ff2b206916ac2473f061e6d64d2bd866367e034cb3bb9f69d80415d70042f0c1",
+    "target": "pinlm_engine/ontology/domain/behavior.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "SnapshotAction",
+      "SnapshotSignal",
+      "normalize_datetime",
+      "optional_datetime_sort_value",
+      "recency_multiplier",
+      "signal_sort_key"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/domain/schemas.py",
+    "source_sha256": "871be8c67568f21a4aa420870e6a23abfabc9704304b3708e8cff33f5836f408",
+    "target": "pinlm_engine/ontology/domain/schemas.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "FeatureDirection",
+      "LongTermProfile",
+      "OnboardingProfile",
+      "OttFilterMode",
+      "ProfileFamilyDiagnostics",
+      "ProfileFeatureEvidence",
+      "ProfileFeatureSignal",
+      "ProfileMaturity",
+      "RuntimeProfileBuildResult",
+      "RuntimeProfileDiagnostics",
+      "ServingContext",
+      "ShortTermPreferenceState",
+      "ShortTermProfile",
+      "UserProfileBundle",
+      "validate_non_negative_counts",
+      "validate_positive_ids",
+      "validate_profile_features",
+      "validate_user_id"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/profiles/profile_builder.py",
+    "source_sha256": "2602be4434a9b5a20f61e4a276fb6e514d5df70c708f9de767bd16b63606bca4",
+    "target": "pinlm_engine/ontology/profiles/profile_builder.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "GraphProfileEdge",
+      "POSITIVE_PROFILE_ACTIONS",
+      "PROFILE_FEATURE_ORDER",
+      "PreferenceShiftAssessment",
+      "RELATION_FEATURES",
+      "SHORT_TERM_ACTIONS",
+      "_FeatureAccumulator",
+      "aggregate_profile_features",
+      "assemble_user_runtime_profile",
+      "assess_preference_shift",
+      "build_onboarding_feature_signals",
+      "feature_distribution_distance",
+      "long_term_decay",
+      "positive_movie_weights",
+      "profile_maturity",
+      "ref_id_sort_key",
+      "resolve_directional_signals",
+      "select_short_term_signals",
+      "short_term_decay",
+      "weighted_group_distance"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/domain/feature_registry.py",
+    "source_sha256": "64a91e9a4ebd35198cba7d4e688899db93aee81c301511b2fc7a02eb92477671",
+    "target": "pinlm_engine/ontology/domain/feature_registry.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "AVAILABLE",
+      "ConsumerBinding",
+      "ConsumerStatus",
+      "FEATURE_REGISTRY",
+      "FeatureConsumer",
+      "FeatureDefinition",
+      "FeatureFamily",
+      "FeatureName",
+      "FeatureSource",
+      "FeatureValueType",
+      "OPTIONAL",
+      "PENDING",
+      "REFERENCE",
+      "REQUIRED",
+      "SourceReadiness",
+      "_FEATURE_BY_NAME",
+      "consumer_bindings",
+      "get_feature_definition",
+      "source"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/config.py",
+    "source_sha256": "20978b426c73b9bcc8a3efcf44ada00d47f4a4f66fac284f80b44e3b9d8bba69",
+    "target": "pinlm_engine/ontology/config.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "PREFERENCE_SHIFT_DISTANCE_NOISE_FLOOR",
+      "PREFERENCE_SHIFT_DRIFT_DISTANCE_THRESHOLD",
+      "PREFERENCE_SHIFT_MIN_HISTORICAL_MOVIES",
+      "PREFERENCE_SHIFT_PRIMARY_FAMILY_WEIGHTS",
+      "PREFERENCE_SHIFT_PRIMARY_GROUP_WEIGHT",
+      "PREFERENCE_SHIFT_SECONDARY_FAMILY_WEIGHTS",
+      "PREFERENCE_SHIFT_SECONDARY_ONLY_CAP",
+      "PROFILE_ACTION_STRENGTHS",
+      "PROFILE_EVIDENCE_PER_FEATURE",
+      "PROFILE_FEATURE_SCORE_CAPS",
+      "PROFILE_FEATURE_TOP_K",
+      "SHORT_TERM_FEATURE_TOP_K",
+      "SHORT_TERM_HALF_LIFE_DAYS",
+      "SHORT_TERM_MAX_ACTIONS",
+      "SHORT_TERM_MIN_DISTINCT_POSITIVE_MOVIES",
+      "SHORT_TERM_STRONG_MIN_DISTINCT_MOVIES",
+      "SHORT_TERM_STRONG_MIN_WEIGHT",
+      "SHORT_TERM_WINDOW_DAYS",
+      "TRAINING_MISSING_TIMESTAMP_MULTIPLIERS",
+      "TRAINING_RECENCY_HALF_LIFE_DAYS",
+      "TRAINING_RECENCY_MIN_MULTIPLIER"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/retrieval/ontology_analyzer.py",
+    "source_sha256": "05f26406d1cea96ca76fe39da2df884cc06879d530d31bf97c3a305252d340b3",
+    "target": "pinlm_engine/ontology/retrieval/ontology_analyzer.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "ANALYZER_FEATURE_ORDER",
+      "_damped_type_score",
+      "_profile_relation",
+      "assemble_candidate_ontology_analyses",
+      "build_profile_rows"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v3/retrieval/retrieval_schemas.py",
+    "source_sha256": "46a10253ed8cd3962420baea9f98ac3c209215b5afc60f8d4cb61b4fc00e852c",
+    "target": "pinlm_engine/ontology/retrieval/retrieval_schemas.py",
+    "change": "pure symbol dependency closure; namespace only; SQL entrypoints omitted",
+    "symbols": [
+      "CandidateFeatureSet",
+      "CandidateOntologyAnalysis",
+      "OntologyTypeScore",
+      "OttCandidateEvidence",
+      "ProfileScope"
+    ],
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  },
+  {
+    "source": "VIDEO_BACK_TTEST_DEMO/app/services/recsys/v9/runtime.py",
+    "source_sha256": "a6b9be03f337c6a4d0a5eef914253cf3aa8436b7571a1ed5ac6b6cdff7d1dc82",
+    "target": "pinlm_engine/evidence.py",
+    "change": "ontology_evidence function extraction; imports relocated",
+    "public_changes": "package/class/function names normalized to pinlm_engine; scoring logic preserved"
+  }
+]

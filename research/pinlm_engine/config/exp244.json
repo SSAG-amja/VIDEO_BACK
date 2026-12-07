@@ -1,0 +1,138 @@
+{
+  "fusion": {
+    "actor_confidence_gain": 0.05,
+    "adaptive_routing": true,
+    "calibration": "rank_percentile",
+    "maximum_ordering_weight": 0.45,
+    "minimum_ordering_weight": 0.05,
+    "ordering_weight": 0.3,
+    "shortlist_size": 50,
+    "theme_confidence_gain": 0.1
+  },
+  "ordering_lightfm": {
+    "actor_idf_strength": 0.0,
+    "actor_limit": 20,
+    "actor_max_frequency_percentile": null,
+    "actor_min_movie_occurrence": 3,
+    "epochs": 40,
+    "family_masses": [
+      [
+        "genre",
+        0.14
+      ],
+      [
+        "actor",
+        0.65
+      ],
+      [
+        "theme",
+        0.15
+      ]
+    ],
+    "family_weights": [],
+    "feature_families": [
+      "genre",
+      "actor",
+      "theme"
+    ],
+    "identity_weight": 0.06,
+    "item_alpha": 0.0,
+    "item_feature_normalization": "family_mass",
+    "keyword_idf_strength": 0.0,
+    "keyword_limit": 20,
+    "learning_rate": 0.05,
+    "loss": "warp",
+    "max_sampled": 10,
+    "no_components": 96,
+    "pinned_weight": 1.0,
+    "random_state": 42,
+    "recency_strength": 0.0,
+    "saved_weight": 3.0,
+    "semantic_user_profile": false,
+    "user_alpha": 0.0,
+    "user_family_masses": [],
+    "user_identity_weight": 1.0,
+    "user_profile_min_occurrence": 2,
+    "user_profile_min_saved": 1,
+    "user_profile_mode": "dense_v1",
+    "user_profile_top_k_per_family": 5,
+    "warp_kos_k": 5,
+    "warp_kos_n": 10
+  },
+  "pairwise": {
+    "broad_profile_weight": 0.1,
+    "director_weight": 0.13,
+    "genre_weight": 0.1,
+    "high_confidence": 0.65,
+    "high_max_move": 4,
+    "lightfm_confidence_weight": 0.28,
+    "margin_std_limit": 0.3,
+    "maximum_promotions": 2,
+    "medium_confidence": 0.45,
+    "medium_max_move": 2,
+    "minimum_agreement": 2,
+    "pairwise_advantage": 0.06,
+    "primary_weight": 0.42,
+    "semantic_confidence_weight": 0.72,
+    "shortlist_size": 30,
+    "strong_profile_weight": 0.2,
+    "support_weight": 0.05,
+    "top10_threshold": 0.48,
+    "top3_threshold": 0.86,
+    "top5_threshold": 0.74,
+    "very_high_confidence": 0.82,
+    "very_high_max_move": 7
+  },
+  "retrieval_lightfm": {
+    "actor_idf_strength": 0.0,
+    "actor_limit": 20,
+    "actor_max_frequency_percentile": null,
+    "actor_min_movie_occurrence": 3,
+    "epochs": 40,
+    "family_masses": [],
+    "family_weights": [],
+    "feature_families": [
+      "genre",
+      "actor"
+    ],
+    "identity_weight": 1.0,
+    "item_alpha": 0.0,
+    "item_feature_normalization": "lightfm_default",
+    "keyword_idf_strength": 0.0,
+    "keyword_limit": 20,
+    "learning_rate": 0.05,
+    "loss": "warp",
+    "max_sampled": 10,
+    "no_components": 96,
+    "pinned_weight": 2.0,
+    "random_state": 42,
+    "recency_strength": 0.0,
+    "saved_weight": 4.0,
+    "semantic_user_profile": false,
+    "user_alpha": 0.0,
+    "user_family_masses": [],
+    "user_identity_weight": 1.0,
+    "user_profile_min_occurrence": 2,
+    "user_profile_min_saved": 1,
+    "user_profile_mode": "dense_v1",
+    "user_profile_top_k_per_family": 5,
+    "warp_kos_k": 5,
+    "warp_kos_n": 10
+  },
+  "theme_safe": {
+    "confidence_pairs": 3,
+    "demotion_cap": 0.015,
+    "enabled_families": [
+      "theme"
+    ],
+    "max_top10_drop": 2,
+    "max_top5_drop": 0,
+    "negative_confidence_pairs": 8,
+    "negative_weight": 0.0,
+    "positive_weight": 0.08,
+    "promotion_cap": 0.05,
+    "shortlist_size": 50,
+    "top10_demotion_scale": 0.4,
+    "top5_demotion_scale": 0.15
+  }
+}

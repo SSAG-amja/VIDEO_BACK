@@ -1,0 +1,51 @@
+{
+  "protocol": "service_topk_v1_ml20m_80_20",
+  "dataset": "MovieLens-20M",
+  "users": 500,
+  "warm_candidate_catalog_size": 6436,
+  "status": "historical fixed-cohort diagnostic; not a new run or blind confirmatory result",
+  "models": [
+    {
+      "name": "Single LightFM (WARP)",
+      "metrics": {
+        "hit_rate_at_10": 0.544,
+        "ndcg_at_10": 0.09863709301108371,
+        "recall_at_10": 0.04614851206066254
+      },
+      "source_file": "version-remap-20260915/v5-official.json",
+      "source_sha256": "726c8958c4c86d1c6a5ec9931241172ef26bc91fcc5920dc6715c54b87be2b01"
+    },
+    {
+      "name": "Single implicit (ALS)",
+      "metrics": {
+        "hit_rate_at_10": 0.622,
+        "ndcg_at_10": 0.11422484247560827,
+        "recall_at_10": 0.05595422036411987
+      },
+      "source_file": "v7-official.json",
+      "source_sha256": "41f7158e2cec3f2ed0d883bd752db996028f68114840042a8de545102478449c"
+    },
+    {
+      "name": "PINLM Engine (exp-244)",
+      "metrics": {
+        "hit_rate_at_10": 0.668,
+        "ndcg_at_10": 0.11641727509833129,
+        "recall_at_10": 0.056745300666000864
+      },
+      "source_file": "v9-exp-244-official.json",
+      "source_sha256": "602644247feea7fc22125f0d32d62344ecd0c91cd07d8e6a13ebc1ab2e2cf94f"
+    }
+  ],
+  "relative_delta_percent": {
+    "Single LightFM (WARP)": {
+      "hit_rate_at_10": 22.794117647058833,
+      "ndcg_at_10": 18.02585776250487,
+      "recall_at_10": 22.962362451488726
+    },
+    "Single implicit (ALS)": {
+      "hit_rate_at_10": 7.395498392282973,
+      "ndcg_at_10": 1.919400872179966,
+      "recall_at_10": 1.413799167843055
+    }
+  }
+}

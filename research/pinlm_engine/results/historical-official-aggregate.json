@@ -1,0 +1,28 @@
+{
+  "experiment_id": "v9-exp-244",
+  "status": "historical diagnostic; not a new run; not a blind test",
+  "metrics": {
+    "hit_rate_at_10": 0.668,
+    "ndcg_at_10": 0.11641727509833129,
+    "recall_at_10": 0.056745300666000864
+  },
+  "candidate_catalog_size": 6436,
+  "users": {
+    "evaluable_users": 500,
+    "skipped_no_eligible_positive_users": 0,
+    "trained_users": 500
+  },
+  "runtime_seconds": {
+    "data_load_and_validation": 2.704209068993805,
+    "feature_load_and_build": 191.66751981199195,
+    "full_catalog_scoring_and_lightfm_ordering": 10.823843691003276,
+    "metric_evaluation": 0.01817308099998627,
+    "ontology_evidence": 275.266969231001,
+    "ordering_fit": 58.53837210299389,
+    "pairwise_and_theme_rerank": 6.429079336012364,
+    "retrieval_fit": 51.85355372200138,
+    "total": 598.5143381980015
+  },
+  "source_sha256": "602644247feea7fc22125f0d32d62344ecd0c91cd07d8e6a13ebc1ab2e2cf94f",
+  "checkpoint_status": "Official runner did not persist trained models. Separately exported service checkpoint uses a later metadata snapshot; these scores MUST NOT be attributed to it."
+}

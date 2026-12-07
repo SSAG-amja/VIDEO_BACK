@@ -1,3 +1,15 @@
+# PINLM Engine — 추천 알고리즘·공통 평가 공개 브랜치
+
+이 브랜치에는 박현식이 수행한 LightFM + Ontology 추천 고도화 및 공통 평가 작업을
+확인할 수 있는 최소 연구 코드가 추가되어 있습니다. 서비스 운영 브랜치와 별도로
+관리하며, 데이터·학습 가중치·DB 덤프는 포함하지 않습니다.
+
+**[PINLM Engine 구조 · 본인 기여 · 성능 · 실행 방법 →](research/pinlm_engine/README.md)**
+
+기존 백엔드 안내는 아래에 유지합니다.
+
+---
+
 
 
 # 1. Tree Structure
